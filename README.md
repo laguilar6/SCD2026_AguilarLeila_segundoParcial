@@ -7,7 +7,7 @@ Presentación de proyecto para la materia Sociología de la cultura digital
 
 ---
 
-## [👉 Hacé clic acá para ver el proyecto 👈](https://laguilar6.github.io/SCD2026_AguilarLeila_segundoParcial/)
+## [Acceso a la web](https://laguilar6.github.io/SCD2026_AguilarLeila_segundoParcial/)
 
 
 ### Tecnologías Utilizadas
