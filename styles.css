@@ -1,0 +1,297 @@
+:root {
+    --black: #000;
+    --white: #fff;
+    --red: #EE2625;
+
+    --bezzy: cubic-bezier(0.8, 0, 0, 1);
+    --bezzy2: cubic-bezier(0.430, 0.195, 0.020, 1);
+    --bezzy3: cubic-bezier(0.5, 0, 0, 1);
+}
+
+/* Hide scrollbars for all elements */
+* {
+    margin: 0;
+	padding: 0;
+    scrollbar-width: none; /* Firefox */
+    -ms-overflow-style: none;  /* IE and Edge */
+    box-sizing: border-box;
+	-webkit-font-smoothing: subpixel-antialiased;
+	-moz-osx-font-smoothing: grayscale;
+	text-rendering: geometricPrecision;
+}
+*::-webkit-scrollbar {
+    display: none;
+}
+
+html, body {
+    /* Easy rems, 1rem - 10px */
+    font-size: 62.5%;
+    background: var(--black);
+    color: var(--white);
+}
+
+.wrapper {
+    position: relative;
+    height: 100svh;
+    overflow: hidden;
+}
+
+.content {
+    position: relative;
+}
+
+.hero {
+    position: relative;
+    z-index: 1;
+
+    display: grid;
+    place-items: center;
+
+    width: 100%;
+    height: 100svh;
+    overflow: clip;
+
+    & picture, & img {
+        display: block;
+    }
+
+    & picture {
+        position: absolute;
+        inset: 0;
+        z-index: -1;
+        background: var(--black);
+
+        & img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+    }
+}
+
+/* --- ESTILOS PARA EL TEXTO SVG --- */
+
+.marquee-text {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    z-index: 2; 
+    pointer-events: none; 
+    overflow: visible;
+}
+
+.marquee-text text {
+    /* Achicamos un poco el bloque rojo general */
+    font-size: 11vw; 
+    letter-spacing: -0.02em;
+}
+
+.text-red {
+    fill: var(--red);
+    font-family: "Druk Trial", sans-serif;
+    font-weight: 700;
+    text-transform: uppercase;
+    /* Bajamos la opacidad para que deje ver un poco la imagen y no compita tanto */
+    opacity: 0.85; 
+}
+
+.text-white {
+    fill: var(--white);
+    font-family: "Ms Madi", cursive;
+    font-weight: 400;
+    /* Hacemos el texto blanco un poco más grande para que domine la escena */
+    font-size: 16vw; 
+    transform: rotate(-5deg);
+    transform-origin: center;
+    /* Agregamos una sombra suave para separarlo del fondo rojo */
+    filter: drop-shadow(2px 4px 4px rgba(0, 0, 0, 0.8));
+}
+
+/* Ajuste específico SOLO para la sección de Roth */
+#seccion-Roth .text-red {
+    font-size: 10vw; 
+}
+
+/* Ajuste específico SOLO para la sección de Casile */
+#seccion-Casile .text-red {
+    font-size: 6vw; 
+}
+
+/* Este es el tamaño de la primera línea ("un texto") */
+#seccion-Casile .text-white {
+    font-size: 13vw; 
+}
+
+/* Este es el tamaño exclusivo de la segunda línea ("colectivamente" en ROJO) */
+#seccion-Casile .text-red-small {
+    font-size: 6vw; /* Mantiene el tamaño chico */
+    font-family: "Druk Trial", sans-serif; /* Fuerza la fuente de bloque, no la manuscrita */
+    text-transform: uppercase; /* Para que quede todo en mayúsculas */
+    fill: var(--red); /* Se asegura de que sea rojo */
+    opacity: 0.85; /* Mantiene la opacidad original del rojo */
+}
+
+/* Everything below here is not needed to create the infinite scroll effect */
+
+/* Header Styling */
+
+header, footer {
+    position: fixed;
+    z-index: 12;
+
+    display: flex;
+    align-items: center;
+    padding: 1.2rem;
+    background: linear-gradient(to var(--dir), rgba(0, 0, 0, 0.8) -50%, rgba(0, 0, 0, 0) 100%);
+
+    nav {
+        display: flex;
+        align-items: center;
+        gap: 2.4rem;
+    }
+
+
+    h1, a {
+        display: inline-block;
+        
+        color: var(--white);
+        font-size: 1.2rem;
+        font-family: "Inter Tight", sans-serif;
+        font-optical-sizing: auto;
+        font-weight: 400;
+        transition: opacity 0.4s var(--bezzy2);
+    }
+
+    a {
+        &:hover {
+            opacity: 0.5;
+        }
+    }
+}
+
+
+header {
+    --dir: bottom;
+
+    justify-content: space-between;
+    inset: 0 0 auto 0;
+}
+
+footer {
+    --dir: top;
+
+    justify-content: center;
+    inset: auto 0 0 0;
+}
+
+/* --- ESTILOS PARA LOS CONTROLES FLOTANTES --- */
+.controls-container {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    z-index: 50;
+    
+    display: flex;
+    gap: 1rem; /* Separación entre los botones */
+    align-items: center;
+}
+
+/* Estilos compartidos para ambos botones */
+.control-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 4.5rem;
+    height: 4.5rem;
+    
+    background: rgba(0, 0, 0, 0.5);
+    color: var(--white);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    cursor: pointer;
+    
+    transition: background 0.3s ease, transform 0.2s ease;
+    backdrop-filter: blur(5px);
+    
+    /* Por si el navegador pone subrayado en el <a> */
+    text-decoration: none; 
+}
+
+.control-btn:hover {
+    background: rgba(238, 38, 37, 0.8); /* Rojo al pasar el mouse */
+    transform: scale(1.1);
+}
+
+.control-btn:active {
+    transform: scale(0.95);
+}
+
+/* --- ESTILOS PARA EL TOOLTIP DE YOUTUBE --- */
+.tooltip-wrapper {
+    position: relative; /* Para que el texto se posicione respecto a este contenedor */
+    display: flex;
+    align-items: center;
+}
+
+.tooltip-text {
+    position: absolute;
+    right: 100%; /* Lo posiciona a la izquierda del botón */
+    margin-right: 1.5rem; /* Separación entre el texto y el botón */
+    
+    /* Estilos visuales del globo de texto */
+    background: rgba(0, 0, 0, 0.8);
+    color: var(--white);
+    font-family: "Inter Tight", sans-serif;
+    font-size: 1.2rem;
+    white-space: nowrap; /* Evita que el texto se rompa en varias líneas */
+    padding: 0.8rem 1.2rem;
+    border-radius: 4px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(5px);
+    
+    /* Animación de aparición */
+    opacity: 0;
+    visibility: hidden;
+    transform: translateX(10px); /* Pequeño desplazamiento inicial */
+    transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s;
+    pointer-events: none; /* Para que el texto no bloquee el clic del botón */
+}
+
+/* Mostrar el texto al pasar el mouse por el contenedor */
+.tooltip-wrapper:hover .tooltip-text {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(0);
+}
+
+/* Mobile Styling */
+@media (max-width: 700px) {
+    header, footer {
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+        gap: 1.2rem;
+        padding: 2.4rem;
+
+        & nav {
+            gap: 1.2rem;
+        }
+    }
+
+    /* Ajuste para mobile de los controles */
+    .controls-container {
+        bottom: 8rem; /* Lo subimos en mobile para que no choque con el footer */
+        right: 1.5rem;
+        gap: 0.8rem;
+    }
+    
+    .control-btn {
+        width: 4rem;
+        height: 4rem;
+    }
+
+    /* Ocultamos el tooltip en mobile porque no hay hover */
+    .tooltip-text {
+        display: none;
+    }
+}
