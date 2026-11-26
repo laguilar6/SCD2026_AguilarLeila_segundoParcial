@@ -1,16 +1,17 @@
 # SCD2026 - Aguilar Leila | Segundo Parcial
-
 *Presentación de proyecto para la materia Sociología de la cultura digital*
+
+---
 
 > Bienvenidxs a este espacio de experimentación visual, creado para el Segundo Parcial de la materia. A través del scroll infinito y el juego tipográfico, este sitio propone un recorrido interactivo por las obras de Evan Roth, Romina Casile y Ana Laura Cantera, invitando a redescubrir sus trabajos desde una mirada digital y dinámica.
 
 ---
 
-## 🔗 [👉 Hacé clic acá para ver el proyecto 👈](https://laguilar6.github.io/SCD2026_AguilarLeila_segundoParcial/)
+## [👉 Hacé clic acá para ver el proyecto 👈](https://laguilar6.github.io/SCD2026_AguilarLeila_segundoParcial/)
 
 ---
 
-### 🛠️ Tecnologías Utilizadas
+### Tecnologías Utilizadas
 
 [![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=white)](https://greensock.com/gsap/)
 [![Lenis](https://img.shields.io/badge/Lenis-000000?style=for-the-badge&logo=javascript&logoColor=white)](https://lenis.studio/)
@@ -29,7 +30,7 @@ Este proyecto utiliza animaciones puras de JavaScript y CSS moderno:
 **Leila Aguilar**
 *Estudiante de Licenciatura en Artes Digitales*
 *UNIVERSIDAD NACIONAL DE QUILMES*
-* [LINK A LA WEB DE LA UNQ](https://www.unq.edu.ar/carrera/81-licenciatura-en-artes-digitales/) *
+[LINK A LA WEB DE LA UNQ](https://www.unq.edu.ar/carrera/81-licenciatura-en-artes-digitales/) 
 
 ---
 *Proyecto con fines académicos. Las imágenes y textos de las obras pertenecen a sus respectivos autores (Evan Roth, Romina Casile, Ana Laura Cantera).*
