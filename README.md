@@ -1,5 +1,5 @@
 # SCD2026 - Aguilar Leila | Segundo Parcial
-*Presentación de proyecto para la materia Sociología de la cultura digital*
+Presentación de proyecto para la materia Sociología de la cultura digital
 
 ---
 
@@ -9,7 +9,6 @@
 
 ## [👉 Hacé clic acá para ver el proyecto 👈](https://laguilar6.github.io/SCD2026_AguilarLeila_segundoParcial/)
 
----
 
 ### Tecnologías Utilizadas
 
@@ -28,9 +27,9 @@ Este proyecto utiliza animaciones puras de JavaScript y CSS moderno:
 ### Autora
 
 **Leila Aguilar**
-*Estudiante de Licenciatura en Artes Digitales*
-*UNIVERSIDAD NACIONAL DE QUILMES*
+
+*Estudiante de Licenciatura en Artes Digitales de la UNIVERSIDAD NACIONAL DE QUILMES*
+
 [LINK A LA WEB DE LA UNQ](https://www.unq.edu.ar/carrera/81-licenciatura-en-artes-digitales/) 
 
----
 *Proyecto con fines académicos. Las imágenes y textos de las obras pertenecen a sus respectivos autores (Evan Roth, Romina Casile, Ana Laura Cantera).*
